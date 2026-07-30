@@ -161,8 +161,8 @@ const Hero = () => {
         {/* Stats Bar */}
         <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
-            { label: 'Projects', value: '15+', icon: Code2 },
-            { label: 'Experience', value: '1 Year', icon: Terminal },
+            { label: 'Projects', value: '25+', icon: Code2 },
+            { label: 'Experience', value: '1.5 Year', icon: Terminal },
             { label: 'Certifications', value: '8+', icon: Braces },
             { label: 'Publications', value: '6', icon: Code2 },
           ].map((stat, index) => (
