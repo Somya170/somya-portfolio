@@ -1,6 +1,12 @@
 import { FileText, ExternalLink } from "lucide-react";
 
 const publications = [
+    {
+    title: "Development of Quantum-Ready Digital Wallet using Blockchain by Integrating Post- Quantum Cryptography, Dynamic Fees, and Proof-of-Work Consensus",
+    status: "Published at IEEE Explorer",
+    description: "Blockchain-based quantum-secure digital wallet with dynamic fees and enhanced transaction security.",
+    link: "https://ieeexplore.ieee.org/document/11497715", // 🔗 Add your real link here
+  },
   {
     title: "AI powered BMS for EVs",
     status: "Under review at ACET-25",
