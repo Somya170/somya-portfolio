@@ -164,7 +164,7 @@ const Hero = () => {
             { label: 'Projects', value: '15+', icon: Code2 },
             { label: 'Experience', value: '1 Year', icon: Terminal },
             { label: 'Certifications', value: '8+', icon: Braces },
-            { label: 'Publications', value: '5', icon: Code2 },
+            { label: 'Publications', value: '6', icon: Code2 },
           ].map((stat, index) => (
             <div
               key={index}
