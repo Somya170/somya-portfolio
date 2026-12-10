@@ -133,7 +133,7 @@ const Hero = () => {
             <div className="flex flex-wrap gap-4 justify-center lg:justify-start pt-4">
               
 <a
-  href="https://drive.google.com/file/d/1vbiNU5F_F0PLX9yzsi7GwoW0ArjXsx0X/view?usp=drive_link"
+  href="https://drive.google.com/file/d/1a4BorOyl063iGdBH7k8ELbYlx6egkAEc/view?usp=sharing"
   target="_blank"
   rel="noopener noreferrer"
 >
