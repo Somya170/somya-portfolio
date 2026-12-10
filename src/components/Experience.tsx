@@ -25,12 +25,13 @@ const experiences = [
     wideLogo: true,
   },
   {
-    company: "Prodigy InfoTech",
-    role: "Generative AI Intern",
-    duration: "Aug 2024 – Sep 2024",
-    skills: ["Generative AI", "NLP", "Transformers", "Python"],
-    description: "Worked on cutting-edge generative AI projects including text generation and document processing.",
+    company: "Elektraboost Technologies Pvt. Ltd.",
+    role: "AI/ML Intern",
+    duration: "May 2025 – July 2025",
+    skills: ["Python", "PyTorch", "Transformers", "OpenCV", "Pandas"],
+    description: "Applied Python and deep learning (Transformers) to optimize Battery Management Systems. Built robust ETL pipelines and improved model accuracy for time-series sensor data. Explored computer vision and LLMs to solve real-world engineering challenges.",
     logo: companyProdigy,
+    logoAlt: "Prodigy InfoTech logo",
   },
 
   {
@@ -78,7 +79,7 @@ const Experience = () => {
                   {exp.logo ? (
                     <img
                       src={exp.logo}
-                      alt={`${exp.company} logo`}
+                      alt={exp.logoAlt || `${exp.company} logo`}
                       className={`relative h-20 rounded-lg border border-border ${exp.wideLogo ? "w-32 object-contain bg-background" : "w-20 object-cover"}`}
                       loading="lazy"
                     />
