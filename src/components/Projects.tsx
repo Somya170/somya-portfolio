@@ -5,21 +5,27 @@ import projectScanner from "@/assets/project-scanner.jpg";
 import projectSummarizer from "@/assets/project-summarizer.jpg";
 import projectCrowd from "@/assets/project-crowd.jpg";
 import projectJansetu from "@/assets/project-Jansetu.jpg";
+import projectShopfloor from "@/assets/project-shopfloor.png";
+import projectDocYork from "@/assets/project-docyork.png";
 
 const projects = [
   {
     title: "Shopfloor Copilot",
     tech: ["Python", "Flask", "LangChain", "Qdrant", "Isolation Forest", "Next.js"],
     description: "Built an edge-AI industrial monitoring platform on NVIDIA Jetson with real-time anomaly detection, a RAG-based assistant for machine and compliance queries, and automated PDF/Excel reporting.",
-    image: null,
-    github: null,
+    image: projectShopfloor,
+    imageAlt: "Shopfloor Copilot industrial monitoring dashboard with machine readings and charts",
+    containImage: true,
+    github: "https://github.com/Somya170/shopfloor-copilot",
   },
   {
     title: "DocYork",
     tech: ["Python", "FastAPI", "DuckDB", "LLMs", "React"],
     description: "Built a text-to-SQL analytics engine to query Excel/CSV data in English/Hindi, with DuckDB-based execution for verified answers and interactive visualizations.",
-    image: null,
-    github: null,
+    image: projectDocYork,
+    imageAlt: "DocYork natural language data analytics dashboard",
+    containImage: true,
+    github: "https://github.com/Somya170/DocYork",
   },
   {
     title: "AQI Prediction Model",
@@ -90,8 +96,8 @@ const Projects = () => {
                 {project.image ? (
                   <img
                     src={project.image}
-                    alt={project.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    alt={project.imageAlt || project.title}
+                    className={`w-full h-full transition-transform duration-500 group-hover:scale-110 ${project.containImage ? "object-contain bg-background" : "object-cover"}`}
                     loading="lazy"
                   />
                 ) : (

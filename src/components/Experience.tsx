@@ -1,5 +1,7 @@
 import { Briefcase } from "lucide-react";
 import companyProdigy from "@/assets/company-prodigy.jpg";
+import companyKsolves from "@/assets/company-ksolves.png";
+import companyYash from "@/assets/company-yash.png";
 import yipsilionit from "@/assets/imagee.png";
 import companyigtr from "@/assets/igtr.png";
 
@@ -10,7 +12,8 @@ const experiences = [
     duration: "Sept 2026 – Present",
     skills: ["Python", "LangChain", "LangGraph", "Chainlit", "Agentic AI", "LLMs"],
     description: "Working on agentic AI systems and AI automation solutions. Designing real-world agent workflows using LangChain and LangGraph, with multi-step, stateful flows and tool orchestration. Developing end-to-end applications, including conversational interfaces in Chainlit, to automate business processes for the client.",
-    logo: null,
+    logo: companyKsolves,
+    wideLogo: true,
   },
   {
     company: "YASH Technologies",
@@ -18,7 +21,8 @@ const experiences = [
     duration: "Feb 2026 – Aug 2026",
     skills: ["Python", "Computer Vision", "Machine Learning", "Anomaly Detection", "NVIDIA Jetson"],
     description: "Researched and developed AI-integrated Visual Inspection Systems and predictive maintenance techniques for industrial IoT. Applied Machine Learning models (Regression, Anomaly Detection) and Computer Vision to analyze real-time sensor data for early fault detection. Exploring NVIDIA Jetson edge computing for industrial safety and automated pattern recognition.",
-    logo: null,
+    logo: companyYash,
+    wideLogo: true,
   },
   {
     company: "Prodigy InfoTech",
@@ -75,7 +79,7 @@ const Experience = () => {
                     <img
                       src={exp.logo}
                       alt={`${exp.company} logo`}
-                      className="relative w-20 h-20 rounded-lg object-cover border border-border"
+                      className={`relative h-20 rounded-lg border border-border ${exp.wideLogo ? "w-32 object-contain bg-background" : "w-20 object-cover"}`}
                       loading="lazy"
                     />
                   ) : (
