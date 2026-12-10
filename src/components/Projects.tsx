@@ -8,6 +8,20 @@ import projectJansetu from "@/assets/project-Jansetu.jpg";
 
 const projects = [
   {
+    title: "Shopfloor Copilot",
+    tech: ["Python", "Flask", "LangChain", "Qdrant", "Isolation Forest", "Next.js"],
+    description: "Built an edge-AI industrial monitoring platform on NVIDIA Jetson with real-time anomaly detection, a RAG-based assistant for machine and compliance queries, and automated PDF/Excel reporting.",
+    image: null,
+    github: null,
+  },
+  {
+    title: "DocYork",
+    tech: ["Python", "FastAPI", "DuckDB", "LLMs", "React"],
+    description: "Built a text-to-SQL analytics engine to query Excel/CSV data in English/Hindi, with DuckDB-based execution for verified answers and interactive visualizations.",
+    image: null,
+    github: null,
+  },
+  {
     title: "AQI Prediction Model",
     tech: ["Python", "LSTM", "TensorFlow", "Data Analysis"],
     description: "Advanced air quality prediction system using LSTM neural networks for accurate forecasting.",
@@ -73,12 +87,18 @@ const Projects = () => {
             >
               {/* Project Image */}
               <div className="relative h-48 overflow-hidden">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  loading="lazy"
-                />
+                {project.image ? (
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    loading="lazy"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center bg-secondary text-primary font-mono text-2xl" aria-hidden="true">
+                    {`<${project.title} />`}
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent opacity-60"></div>
               </div>
 
@@ -88,14 +108,17 @@ const Projects = () => {
                   <h3 className="text-xl font-bold text-foreground group-hover:text-accent transition-colors">
                     {project.title}
                   </h3>
-                  <a
-  href={project.github}
-  target="_blank"
-  rel="noopener noreferrer"
-  className="hover:scale-110 transition-transform duration-200"
->
-  <ExternalLink className="w-5 h-5 text-muted-foreground group-hover:text-accent transition-colors" />
-</a>
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open ${project.title} project`}
+                      className="hover:scale-110 transition-transform duration-200"
+                    >
+                      <ExternalLink className="w-5 h-5 text-muted-foreground group-hover:text-accent transition-colors" />
+                    </a>
+                  )}
 
                 </div>
 

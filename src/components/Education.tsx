@@ -7,7 +7,7 @@ const educationData = [
     institution: "Symbiosis University of Applied Sciences",
     degree: "B.Tech in Computer Science & Information Technology",
     duration: "2022 – 2026",
-    grade: "CGPA: 8.12",
+    grade: "CGPA: 7.76",
     logo: symbiosisLogo,
   },
   {
