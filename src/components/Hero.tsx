@@ -4,7 +4,9 @@ import profilePhoto from "@/assets/profile-photo.jpg";
 
 const Hero = () => {
   const scrollToContact = () => {
-    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById("contact")?.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
   };
 
   return (
@@ -164,7 +166,7 @@ const Hero = () => {
             { label: 'Projects', value: '25+', icon: Code2 },
             { label: 'Experience', value: '1.5 Year', icon: Terminal },
             { label: 'Certifications', value: '8+', icon: Braces },
-            { label: 'Publications', value: '6', icon: Code2 },
+            { label: 'Publications', value: '7', icon: Code2 },
           ].map((stat, index) => (
             <div
               key={index}

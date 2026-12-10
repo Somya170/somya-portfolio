@@ -1,25 +1,38 @@
 import { Briefcase } from "lucide-react";
-import companyISoftZone from "@/assets/company-isoftzone.jpg";
-import companyProdigy from "@/assets/company-prodigy.jpg";
+import companyKsolves from "@/assets/company-ksolves.png";
+import companyYash from "@/assets/company-yash.png";
 import yipsilionit from "@/assets/imagee.png";
 import companyigtr from "@/assets/igtr.png";
 
 const experiences = [
   {
-    company: "I-SOFTZONE",
-    role: "AI/ML Engineer Intern",
-    duration: "May 2025 – July 2025",
-    skills: ["Python", "Machine Learning", "Deep Learning", "TensorFlow"],
-    description: "Developed AI-powered solutions and implemented machine learning models for real-world applications.",
-    logo: companyISoftZone,
+    company: "Ksolves India Limited",
+    role: "Junior Software Engineer",
+    duration: "Sept 2026 – Present",
+    skills: ["Python", "LangChain", "LangGraph", "Chainlit", "Agentic AI", "LLMs"],
+    description: "Working on agentic AI systems and AI automation solutions. Designing real-world agent workflows using LangChain and LangGraph, with multi-step, stateful flows and tool orchestration. Developing end-to-end applications, including conversational interfaces in Chainlit, to automate business processes for the client.",
+    logo: companyKsolves,
+    wideLogo: true,
   },
   {
-    company: "Prodigy InfoTech",
-    role: "Generative AI Intern",
-    duration: "Aug 2024 – Sep 2024",
-    skills: ["Generative AI", "NLP", "Transformers", "Python"],
-    description: "Worked on cutting-edge generative AI projects including text generation and document processing.",
-    logo: companyProdigy,
+    company: "YASH Technologies",
+    role: "AI Solutions Intern",
+    duration: "Feb 2026 – Aug 2026",
+    skills: ["Python", "Computer Vision", "Machine Learning", "Anomaly Detection", "NVIDIA Jetson"],
+    description: "Researched and developed AI-integrated Visual Inspection Systems and predictive maintenance techniques for industrial IoT. Applied Machine Learning models (Regression, Anomaly Detection) and Computer Vision to analyze real-time sensor data for early fault detection. Exploring NVIDIA Jetson edge computing for industrial safety and automated pattern recognition.",
+    logo: companyYash,
+    wideLogo: true,
+  },
+  {
+    company: "Elektraboost Technologies Pvt. Ltd.",
+    role: "AI/ML Intern",
+    duration: "May 2025 – July 2025",
+    skills: ["Python", "PyTorch", "Transformers", "OpenCV", "Pandas"],
+    description: "Applied Python and deep learning (Transformers) to optimize Battery Management Systems. Built robust ETL pipelines and improved model accuracy for time-series sensor data. Explored computer vision and LLMs to solve real-world engineering challenges.",
+    logo: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-b9F1jUjXN9XBlDbzcjYMfLHo4C4wwe.png",
+    logoAlt: "Elektraboost Technologies logo",
+    wideLogo: true,
+    zoomLogo: true,
   },
 
   {
@@ -64,12 +77,20 @@ const Experience = () => {
               <div className="flex items-center justify-center mb-6">
                 <div className="relative">
                   <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-lg blur opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
-                  <img
-                    src={exp.logo}
-                    alt={exp.company}
-                    className="relative w-20 h-20 rounded-lg object-cover border border-border"
-                    loading="lazy"
-                  />
+                  {exp.logo ? (
+                    <div className={`relative h-20 overflow-hidden rounded-lg border border-border ${exp.wideLogo ? "w-32" : "w-20"}`}>
+                      <img
+                        src={exp.logo}
+                        alt={exp.logoAlt || `${exp.company} logo`}
+                        className={`h-full w-full ${exp.wideLogo ? "object-contain bg-background" : "object-cover"} ${exp.zoomLogo ? "scale-[1.7]" : ""}`}
+                        loading="lazy"
+                      />
+                    </div>
+                  ) : (
+                    <div className="relative w-20 h-20 rounded-lg border border-border bg-background flex items-center justify-center" aria-hidden="true">
+                      <Briefcase className="w-8 h-8 text-primary" />
+                    </div>
+                  )}
                 </div>
               </div>
 

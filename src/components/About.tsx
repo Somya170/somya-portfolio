@@ -2,7 +2,7 @@ import { Linkedin, Github, Mail } from "lucide-react";
 import profilePhoto from "@/assets/profile-photo.jpg";
 
 const skills = [
-  "Python",  "SQL", "HTML", "CSS", "Flask", "REST APIs","Django", "AI/ML Libraries", "Data Science", "EDA", "Data Analysis", "Stastical Modelling", "Data Visualization", "Model Deployment","MLOps", "Time Series Forecasting", "OCR Systems", "Data Wrangling",
+  "Python", "Chainlit", "LangChain", "LangGraph", "Agentic AI", "SQL", "HTML", "CSS", "Flask", "REST APIs","Django", "AI/ML Libraries", "Data Science", "EDA", "Data Analysis", "Stastical Modelling", "Data Visualization", "Model Deployment","MLOps", "Time Series Forecasting", "OCR Systems", "Data Wrangling",
   "MVC", "JDBC", "Git", "GitHub", "AWS S3",
   "Google Colab", "Jupyter Notebook", "Computer Vision", 
   "CUDA", "Power BI", "Java",, "Springboot", "Project Management"
@@ -27,18 +27,7 @@ const About = () => {
             <div className="flex items-start gap-3 mb-4">
               <span className="text-primary font-mono text-sm flex-shrink-0 mt-1">01 |</span>
               <p className="text-lg text-foreground leading-relaxed">
-                I'm a passionate B.Tech student specializing in Computer Science and Information Technology, 
-                with a strong focus on Artificial Intelligence and Machine Learning. I thrive on solving 
-                complex problems through innovative solutions and have experience in developing cutting-edge 
-                projects in AI, ML, and computer vision.
-              </p>
-            </div>
-            <div className="flex items-start gap-3">
-              <span className="text-primary font-mono text-sm flex-shrink-0 mt-1">02 |</span>
-              <p className="text-lg text-foreground leading-relaxed">
-                With multiple research publications and internship experiences, I'm constantly exploring 
-                new technologies and methodologies to push the boundaries of what's possible in the field 
-                of AI and software development.
+                Computer Science &amp; Information Technology graduate with strong expertise in Python and practical experience in AI, Machine Learning, and data analytics. Currently working as a Junior Software Engineer at Ksolves India LTD, building agentic AI software systems and automation solutions using LangChain, LangGraph, and Chainlit. National Top Performer in Data Science &amp; ML Hackathon and Global Top 50 in IBM TechXchange 2025 (IBM WatsonX Hackathon). Skilled in Python, Flask, MySQL, and computer vision, with hands-on experience in scikit-learn, pandas, and NumPy.
               </p>
             </div>
 

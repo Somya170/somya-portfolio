@@ -14,18 +14,34 @@ const Index = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    // Enable smooth scrolling
-    document.documentElement.style.scrollBehavior = "smooth";
+    if (loading || window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+
+    const sections = document.querySelectorAll<HTMLElement>(".portfolio-content > section:not(:first-child)");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -40px 0px", threshold: 0 });
+
+    sections.forEach((section) => {
+      section.classList.add("reveal-section");
+      observer.observe(section);
+    });
+
     return () => {
-      document.documentElement.style.scrollBehavior = "auto";
+      observer.disconnect();
+      sections.forEach((section) => section.classList.remove("reveal-section", "is-visible"));
     };
-  }, []);
+  }, [loading]);
 
   return (
     <>
       {loading && <Loader onLoadComplete={() => setLoading(false)} />}
       
-      <div className={`transition-opacity duration-500 ${loading ? "opacity-0" : "opacity-100"}`}>
+      <div className={`portfolio-content transition-opacity duration-500 ${loading ? "opacity-0" : "opacity-100"}`}>
         <Hero />
         <Gallery />
         <About />
@@ -39,7 +55,7 @@ const Index = () => {
         {/* Footer */}
         <footer className="py-8 px-4 text-center border-t border-border bg-card/50">
           <p className="text-sm text-muted-foreground font-mono">
-            <span className="text-primary">$</span> © 2025 Somya Jaiswal. All rights reserved.
+            <span className="text-primary">$</span> © 2026 Somya Jaiswal. All rights reserved.
           </p>
         </footer>
       </div>
