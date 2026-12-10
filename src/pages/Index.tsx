@@ -39,7 +39,7 @@ const Index = () => {
         {/* Footer */}
         <footer className="py-8 px-4 text-center border-t border-border bg-card/50">
           <p className="text-sm text-muted-foreground font-mono">
-            <span className="text-primary">$</span> © 2025 Somya Jaiswal. All rights reserved.
+            <span className="text-primary">$</span> © 2026 Somya Jaiswal. All rights reserved.
           </p>
         </footer>
       </div>
