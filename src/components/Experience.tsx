@@ -1,5 +1,4 @@
 import { Briefcase } from "lucide-react";
-import companyProdigy from "@/assets/company-prodigy.jpg";
 import companyKsolves from "@/assets/company-ksolves.png";
 import companyYash from "@/assets/company-yash.png";
 import yipsilionit from "@/assets/imagee.png";
@@ -30,8 +29,10 @@ const experiences = [
     duration: "May 2025 – July 2025",
     skills: ["Python", "PyTorch", "Transformers", "OpenCV", "Pandas"],
     description: "Applied Python and deep learning (Transformers) to optimize Battery Management Systems. Built robust ETL pipelines and improved model accuracy for time-series sensor data. Explored computer vision and LLMs to solve real-world engineering challenges.",
-    logo: companyProdigy,
-    logoAlt: "Prodigy InfoTech logo",
+    logo: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-b9F1jUjXN9XBlDbzcjYMfLHo4C4wwe.png",
+    logoAlt: "Elektraboost Technologies logo",
+    wideLogo: true,
+    zoomLogo: true,
   },
 
   {
@@ -77,12 +78,14 @@ const Experience = () => {
                 <div className="relative">
                   <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-lg blur opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
                   {exp.logo ? (
-                    <img
-                      src={exp.logo}
-                      alt={exp.logoAlt || `${exp.company} logo`}
-                      className={`relative h-20 rounded-lg border border-border ${exp.wideLogo ? "w-32 object-contain bg-background" : "w-20 object-cover"}`}
-                      loading="lazy"
-                    />
+                    <div className={`relative h-20 overflow-hidden rounded-lg border border-border ${exp.wideLogo ? "w-32" : "w-20"}`}>
+                      <img
+                        src={exp.logo}
+                        alt={exp.logoAlt || `${exp.company} logo`}
+                        className={`h-full w-full ${exp.wideLogo ? "object-contain bg-background" : "object-cover"} ${exp.zoomLogo ? "scale-[1.7]" : ""}`}
+                        loading="lazy"
+                      />
+                    </div>
                   ) : (
                     <div className="relative w-20 h-20 rounded-lg border border-border bg-background flex items-center justify-center" aria-hidden="true">
                       <Briefcase className="w-8 h-8 text-primary" />
